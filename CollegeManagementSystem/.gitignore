@@ -1,0 +1,21 @@
+# Maven generated files
+target/
+**/target/
+
+# Compiled Java files
+*.class
+**/*.class
+
+# Eclipse generated files
+.settings/
+
+# Tomcat generated files
+WEB-INF/classes/
+**/WEB-INF/classes/**
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+**/WEB-INF/classes/
